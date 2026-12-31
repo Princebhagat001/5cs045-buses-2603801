@@ -1,0 +1,23 @@
+/*css*/
+body{
+background-color: lightgrey;
+}
+
+.cards{
+	display: flex;
+	justify-content: space-between;
+}
+
+.card {
+    width: 200px;
+    border: 15px solid green;
+    padding: 20px;
+    background-color: white;
+}
+
+
+.flex-container {
+  display: flex;
+  height: 200px;
+  align-items: flex-start;
+}
